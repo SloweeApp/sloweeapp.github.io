@@ -18,15 +18,23 @@
             color: #333; 
             max-width: 800px; 
             margin: 0 auto; 
-            padding: 20px; 
+            padding: 10px; 
             background-color: #f9f9f9;
         }
         .container {
             background-color: #ffffff;
-            padding: 40px;
+            padding: 20px;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0,0,0,0.05);
         }
+        @media (min-width: 568px) {
+            body {
+                padding: 20px;
+            }
+            .container {
+                padding: 40px;
+            }
+        }        
         h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; color: #000; }
         h2 { margin-top: 30px; color: #000; border-left: 4px solid #007AFF; padding-left: 12px; }
         h3 { color: #444; margin-top: 20px; }
